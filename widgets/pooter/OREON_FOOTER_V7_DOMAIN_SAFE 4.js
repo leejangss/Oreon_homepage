@@ -29,7 +29,7 @@ function syncSiteLinks(root){
     });
   }
   root.querySelectorAll('a.logo, .company-contact a').forEach(function(a){
-    if(a.classList.contains('logo') || a.textContent.trim()==='www.oreonglobal.com')a.href='/';
+    if (a.classList.contains('logo')) {   a.href = '/'; } else if (a.textContent.trim() === 'www.oreonglobal.com') {   a.href = 'https://www.oreon.co.kr/';   a.textContent = 'www.oreon.co.kr'; }
   });
 }
 function connectSocialLinks(root){
