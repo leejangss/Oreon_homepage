@@ -56,7 +56,7 @@
       #${ID} .on-head{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:0 0 30px}
       #${ID} .on-heading{font:600 25px/1.3 Arial,'Noto Sans KR',sans-serif;color:#f0f3f7;letter-spacing:-.02em;margin:0}
       #${ID} .on-small{font:500 11px/1.4 Arial,sans-serif;letter-spacing:.12em;color:#95a7bd}
-      #${ID} .on-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:20px;row-gap:30px;
+      #${ID} .on-grid{display:grid;grid-template-columns:grid-template-columns:repeat(3,minmax(0,1fr));;column-gap:20px;row-gap:30px;
         border-top:1px solid rgba(172,190,213,.28);padding-top:30px}
       #${ID} .on-card{min-width:0;background:rgba(255,255,255,.018);border:1px solid rgba(160,180,205,.18);
         border-radius:15px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
